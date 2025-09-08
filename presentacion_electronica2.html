@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Introducción a la Electrónica</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/theme/white.css">
+  <style>
+    .reveal h1, .reveal h2 {
+      color: #005ce6;
+    }
+    .reveal img {
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .reveal pre code {
+      font-size: 1em;
+      background: #f4f4f4;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <section data-transition="zoom">
+        <h1>📡 Introducción a la Electrónica</h1>
+        <p>Conceptos básicos y componentes fundamentales</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Electronic_circuit.jpg" width="500">
+      </section>
+
+      <section data-transition="fade">
+        <h2>🔍 ¿Qué es la electrónica?</h2>
+        <p>Es la rama de la física y la ingeniería que estudia y aplica sistemas basados en el <strong>control del flujo de electrones</strong>.</p>
+      </section>
+
+      <section data-transition="slide">
+        <h2>🧩 Componentes Básicos</h2>
+        <ul>
+          <li class="fragment fade-up">Resistencia</li>
+          <li class="fragment fade-up">Condensador</li>
+          <li class="fragment fade-up">Inductor</li>
+          <li class="fragment fade-up">Diodo</li>
+          <li class="fragment fade-up">Transistor</li>
+          <li class="fragment fade-up">Circuito Integrado</li>
+        </ul>
+      </section>
+
+      <section data-transition="convex">
+        <h2>🔌 1. Resistencia</h2>
+        <p>Limita el flujo de corriente. Se mide en <strong>Ohmios (Ω)</strong>.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Resistor.jpg" width="300">
+      </section>
+
+      <section data-transition="zoom">
+        <h2>🔋 2. Condensador</h2>
+        <p>Almacena energía en forma de campo eléctrico.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Capacitors.jpg" width="300">
+      </section>
+
+      <section data-transition="slide">
+        <h2>🧲 3. Inductor</h2>
+        <p>Almacena energía en forma de campo magnético.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Inductors.jpg" width="300">
+      </section>
+
+      <section data-transition="fade">
+        <h2>➡️ 4. Diodo</h2>
+        <p>Permite el flujo de corriente en una sola dirección.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Diode.jpg" width="300">
+      </section>
+
+      <section data-transition="convex">
+        <h2>🔄 5. Transistor</h2>
+        <p>Actúa como interruptor o amplificador.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Transistor.jpg" width="300">
+      </section>
+
+      <section data-transition="zoom">
+        <h2>💾 6. Circuito Integrado</h2>
+        <p>Integra múltiples componentes en un solo chip.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Integrated_circuit.jpg" width="300">
+      </section>
+
+      <section data-transition="slide">
+        <h2>🔁 Tipos de Circuitos</h2>
+        <p><strong>Serie:</strong> Misma corriente en todos los componentes.</p>
+        <p><strong>Paralelo:</strong> La corriente se divide entre ramas.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Series_and_parallel_circuits.svg" width="400">
+      </section>
+
+      <section data-transition="fade">
+        <h2>🔧 Montaje de un Circuito Básico</h2>
+        <p>Conecta un LED a una resistencia y batería:</p>
+        <pre class="fragment"><code class="language-cpp">
+void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);
+  delay(1000);
+  digitalWrite(LED_BUILTIN, LOW);
+  delay(1000);
+}
+        </code></pre>
+        <p class="fragment">Este código hace parpadear un LED cada segundo.</p>
+      </section>
+
+      <section data-transition="zoom">
+        <h2>✅ Conclusión</h2>
+        <p>La electrónica es esencial en el mundo moderno. Comprender sus conceptos básicos es el primer paso para innovar.</p>
+        <img class="fragment" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Electronic_components.jpg" width="500">
+      </section>
+
+      <section data-transition="convex">
+        <h2>🧠 ¿Preguntas?</h2>
+        <p>¡Gracias por tu atención!</p>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/plugin/notes/notes.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      transition: 'slide',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      plugins: [RevealNotes]
+    });
+  </script>
+</body>
+</html>
